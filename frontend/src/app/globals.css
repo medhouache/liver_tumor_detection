@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply bg-bg text-ink antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-feature-settings: "cv11", "ss01", "ss03";
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+  ::selection {
+    background: theme("colors.primary.100");
+    color: theme("colors.primary.700");
+  }
+  /* Subtle focus ring used by all interactive UI primitives */
+  *:focus-visible {
+    outline: 2px solid theme("colors.primary.300");
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-border rounded-card shadow-card;
+  }
+  .card-elev {
+    @apply bg-white border border-border rounded-card shadow-elev;
+  }
+  .hairline {
+    @apply border-t border-border;
+  }
+  .stat-label {
+    @apply text-[11px] font-medium uppercase tracking-wider text-ink-muted;
+  }
+  .stat-value {
+    @apply text-3xl font-semibold text-ink tabular-nums;
+  }
+  .stat-sub {
+    @apply text-xs text-ink-muted tabular-nums;
+  }
+}

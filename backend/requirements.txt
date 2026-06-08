@@ -1,0 +1,28 @@
+# Hepalys backend — Python deps
+# Pinned to versions verified locally against the trained checkpoints.
+
+torch>=2.0,<3
+torchvision>=0.15
+transformers>=4.30
+segmentation-models-pytorch>=0.3
+timm
+nibabel>=5
+scipy>=1.10
+numpy
+opencv-python-headless
+albumentations>=1.4
+pillow
+matplotlib
+
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart
+pydantic>=2
+
+# PDF report
+reportlab>=4
+
+# Vessel segmentation (slow, downloads its own weights on first run)
+TotalSegmentator
+dicom2nifti
+xmltodict
